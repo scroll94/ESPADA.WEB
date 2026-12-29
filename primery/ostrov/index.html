@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Остров. Кухни на заказ в Алматы</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--bg:#f2ede6;--ink:#1f2b3d;--hero:#33455c;--hero-ink:#fff;--accent:#e9a478;--on-accent:#1f2b3d;--accent-text:#f3b48b;--line:rgba(255,255,255,.24);--bar:#1f2b3d;--bar-ink:#fff;--r:0;
+--head:Prata,Georgia,serif;--text:"Golos Text",system-ui,sans-serif;--fact:400 27px;--h2:clamp(32px,4.4vw,56px)}
+h1,h2,h3{font-weight:400}
+h1{font-size:clamp(38px,4.9vw,72px);line-height:1.12}
+.say>div{max-width:min(540px,38vw)}
+.pic{left:24%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)}
+.pic img{object-position:60% 40%}
+.pic:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(35,48,66,.9),rgba(35,48,66,0) 24%),linear-gradient(180deg,rgba(35,48,66,.55),rgba(35,48,66,0) 20%)}
+.facts{background:#26354a}
+
+.look{display:grid;grid-template-columns:8fr 4fr;margin-top:40px;background:#fff}
+.look img{width:100%;height:100%;min-height:480px;max-height:620px;object-fit:cover}
+.look [role=radiogroup]{display:flex;flex-direction:column}
+.look button{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:left;background:none;border:0;border-bottom:1px solid #dcd5cb;padding:18px 26px}
+.look button:last-child{border:0}
+.look button b{font:400 24px/1.2 var(--head)}
+.look button span{color:#566070;margin-top:4px;font-size:16px}
+.look button:hover{background:#faf7f3}
+.look [aria-checked=true],.look [aria-checked=true]:hover{background:#33455c;color:#fff}
+.look [aria-checked=true] span{color:#dbe2ec}
+
+.count{background:#33455c;color:#fff}
+.count .g{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,90px);margin-top:44px;align-items:end}
+fieldset{border:0;margin:0 0 34px;padding:0}
+legend{padding:0;margin-bottom:12px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid rgba(255,255,255,.5)}
+.seg label{position:relative;display:grid;place-items:center;min-height:56px;text-align:center;cursor:pointer}
+.seg label+label{border-left:1px solid rgba(255,255,255,.5)}
+.seg input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.seg label:has(:checked){background:var(--accent);color:#1f2b3d;font-weight:600}
+.seg label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+.len{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+input[type=range]{width:100%;height:44px;accent-color:var(--accent)}
+.tot{font:400 clamp(40px,5vw,64px)/1.1 var(--head)}
+.res p{margin:10px 0 24px;color:#dbe2ec}
+.res .btn{width:100%}
+
+.in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px)}
+.in h3{font-size:28px;margin-bottom:14px}
+.in li{padding:13px 0;border-top:1px solid #cfc7bb}
+.days{background:#fff}
+.days ol{margin-top:36px}
+.days li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:20px 0;border-top:1px solid #dcd5cb}
+.days li b{font:400 26px/1.2 var(--head)}
+.days .btn{margin-top:36px;background:#1f2b3d;color:#fff}
+@media(max-width:820px){
+.say>div{max-width:none}.pic{left:0;-webkit-mask-image:linear-gradient(0deg,transparent,#000 30%);mask-image:linear-gradient(0deg,transparent,#000 30%)}
+.pic img{object-position:52% 60%}
+.pic:after{background:linear-gradient(180deg,rgba(35,48,66,.6),rgba(35,48,66,0) 30%)}
+h1{font-size:clamp(34px,10vw,52px)}
+.look{grid-template-columns:1fr;margin-top:26px}.look img{min-height:0;height:270px}
+.look button{padding:14px 18px}.look button b{font-size:21px}
+.count .g,.in{grid-template-columns:1fr}.days li{grid-template-columns:1fr;gap:4px}
+}
+</style></head><body>
+<div class="demo">Макет ESPADA. Название и цены условные</div>
+<header class="hero">
+  <div class="pic"><img src="img/k-hero.webp" alt="Синяя кухня с каменным островом и барными стульями" fetchpriority="high"></div>
+  <div class="top"><a class="logo" href="#">Остров</a><nav><a href="#look">Кухни</a><a href="#count">Рассчитать</a><a href="#days">Сроки</a></nav></div>
+  <div class="say"><div>
+    <h1>Кухня точно по&nbsp;стенам, <em>до&nbsp;миллиметра</em></h1>
+    <p>Делаем кухни на&nbsp;заказ в&nbsp;Алматы. Приедем с&nbsp;замером, нарисуем проект и&nbsp;назовём цену, которая не&nbsp;вырастет.</p>
+    <div class="acts"><a class="btn" href="#count">Рассчитать кухню</a><a class="btn ghost" href="#" data-wa="Здравствуйте! Хочу записаться на бесплатный замер кухни. Адрес: ">Вызвать замерщика</a></div>
+  </div></div>
+  <div class="facts"><dl>
+    <div><dt>от 160 000 ₸</dt><dd>за погонный метр</dd></div>
+    <div><dt>35 дней</dt><dd>от замера до установки</dd></div>
+    <div><dt>0 ₸</dt><dd>замер и проект</dd></div>
+  </dl></div>
+</header>
+
+<section id="look"><div class="wrap">
+  <h2>Какая вам ближе?</h2>
+  <p class="lead">Выберите материал фасадов. Он сразу попадёт в&nbsp;расчёт ниже.</p>
+  <div class="look"><img id="li" alt=""><div role="radiogroup" aria-label="Фасады" id="looks"></div></div>
+</div></section>
+
+<section class="count" id="count"><div class="wrap">
+  <h2>Сколько будет стоить</h2>
+  <div class="g"><form onsubmit="return false">
+    <fieldset><legend>Форма кухни</legend><div class="seg" id="shape">
+      <label><input type="radio" name="s" value="0" checked>Прямая</label><label><input type="radio" name="s" value="1">Угловая</label><label><input type="radio" name="s" value="2">С островом</label></div></fieldset>
+    <div class="len"><label for="len">Длина по стенам</label><output id="lo" for="len"></output></div>
+    <input type="range" id="len" min="2" max="8" step="0.1" value="3.4">
+  </form>
+  <div class="res" aria-live="polite"><div class="tot" id="tot"></div><p id="what"></p><a class="btn" href="#" data-wa>Отправить расчёт в WhatsApp</a></div></div>
+</div></section>
+
+<section><div class="wrap in">
+  <div><h3>Уже в цене</h3><ul><li>Корпус, фасады и столешница</li><li>Петли и ящики с доводчиком</li><li>Доставка по Алматы и подъём</li><li>Сборка, врезка мойки и плиты</li></ul></div>
+  <div><h3>Считаем отдельно</h3><ul><li>Техника: поможем подобрать размеры</li><li>Столешница из натурального камня</li><li>Перенос воды, газа и розеток</li><li>Доставка за город</li></ul></div>
+</div></section>
+
+<section class="days" id="days"><div class="wrap">
+  <h2>35 дней по порядку</h2>
+  <ol><li><b>День 1</b><span>Приезжаем с&nbsp;лазером и&nbsp;образцами фасадов. Замер занимает около часа.</span></li>
+  <li><b>День 3</b><span>Показываем проект и&nbsp;точную цену. Правим, пока вам не&nbsp;понравится.</span></li>
+  <li><b>День 5</b><span>Подписываем договор. Цена и&nbsp;дата установки записаны в&nbsp;нём.</span></li>
+  <li><b>День 34</b><span>Привозим и&nbsp;собираем. Обычно хватает двух дней.</span></li>
+  <li><b>День 35</b><span>Проверяете каждый ящик и&nbsp;только потом вносите остаток.</span></li></ol>
+  <a class="btn" href="#" data-wa="Здравствуйте! Хочу записаться на бесплатный замер кухни. Адрес: ">Записаться на замер</a>
+</div></section>
+<footer><div class="wrap"><span>Остров, кухни на заказ, Алматы</span><span>Каждый день с 10:00 до 20:00</span></div></footer>
+<div class="bar"><span><b id="bs"></b><i id="bn" style="font-style:normal"></i></span><a class="btn" href="#" data-wa>Отправить</a></div>
+<script src="base.js"></script>
+<script>
+const L = [['Цветная эмаль', 'k-teal', 210000, 'Бирюзовая кухня с белой столешницей'], ['Белый глянец', 'k-white', 160000, 'Белая прямая кухня у балкона'], ['Светлое дерево', 'k-wood', 190000, 'Кухня под светлое дерево с тёмным столом'], ['Тёплый шпон', 'k-oak', 260000, 'Кухня из тёплого шпона с подсветкой']];
+const S = [['прямая', 1, 0], ['угловая', 1.08, 0], ['с островом', 1, 450000]];
+let l = 0;
+const len = () => +$('#len').value, sh = () => S[$('#shape :checked').value], m = () => len().toFixed(1).replace('.', ',').replace(',0', '');
+const total = () => Math.round((L[l][2] * len() * sh()[1] + sh()[2]) / 1000) * 1000;
+$('#looks').innerHTML = L.map((x, n) => `<button type="button" role="radio" data-n="${n}"><b>${x[0]}</b><span>${tg(x[2])} за метр</span></button>`).join('');
+function draw() {
+  $$('#looks button').forEach((b, n) => { b.setAttribute('aria-checked', n === l); b.tabIndex = n === l ? 0 : -1 });
+  const src = 'img/' + L[l][1] + '.webp'; if (!$('#li').src.endsWith(src)) $('#li').src = src; $('#li').alt = L[l][3];
+  $('#lo').textContent = m() + ' м'; $('#tot').textContent = tg(total());
+  const w = `${L[l][0]}, ${sh()[0]}, ${m()}\u00a0м`;
+  $('#what').textContent = w + '. Точную цену назовём после замера.'; $('#bs').textContent = tg(total()); $('#bn').textContent = w;
+}
+$('#looks').onclick = e => { const b = e.target.closest('button'); if (b) { l = +b.dataset.n; draw() } };
+$('#looks').onkeydown = e => { const s = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key]; if (s) { e.preventDefault(); l = (l + s + L.length) % L.length; draw(); $$('#looks button')[l].focus() } };
+$('#len').oninput = $('#shape').onchange = draw;
+waText = () => `Здравствуйте! Посчитал кухню на сайте: ${L[l][0].toLowerCase()}, ${sh()[0]}, ${m()} м. Вышло ${tg(total())}. Когда можно на замер?`;
+draw();
+</script></body></html>

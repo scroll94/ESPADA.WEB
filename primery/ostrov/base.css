@@ -1,0 +1,70 @@
+/* Общий каркас: первый экран «картинка с одной стороны, текст с другой». Цвета и шрифты у каждого сайта свои */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--text);overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--head);text-wrap:balance}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1240px,100% - 2*var(--pad));margin-inline:auto}
+:root{--pad:clamp(18px,4vw,56px)}
+
+.demo{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:36px;padding:0 var(--pad);background:#0b0b0b;color:#fff;font:500 13px/1.3 system-ui,sans-serif}
+
+.hero{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:clamp(620px,calc(100svh - 36px),940px);background:var(--hero);color:var(--hero-ink);overflow:hidden}
+.pic{position:absolute;inset:0;z-index:-1}
+.pic img{width:100%;height:100%;object-fit:cover;animation:settle 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settle{from{transform:scale(1.05)}}
+.top{display:flex;align-items:center;gap:32px;padding-block:22px;width:min(1240px,100% - 2*var(--pad));margin-inline:auto}
+.logo{font-family:var(--head);text-decoration:none;font-size:28px;line-height:1}
+.top nav{display:flex;gap:26px;margin-left:auto;font-size:16px}
+.top nav a{text-decoration:none;padding:10px 0}
+.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.say{width:min(1240px,100% - 2*var(--pad));margin:auto;padding-block:24px}
+.say>div{max-width:600px}
+.right .say>div{margin-left:auto}
+.say h1 em{font-style:normal;color:var(--accent-text,var(--accent))}
+.say p{margin-top:20px;font-size:19px;max-width:30em;text-wrap:pretty}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border:1px solid transparent;border-radius:var(--r);background:var(--accent);color:var(--on-accent);font-weight:600;text-decoration:none;white-space:nowrap;transition:filter .15s}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:none;color:inherit;border-color:currentColor}
+.facts{border-top:1px solid var(--line)}
+.facts dl{width:min(1240px,100% - 2*var(--pad));margin-inline:auto;display:grid;grid-template-columns:repeat(3,1fr)}
+.facts div{padding:20px 24px 22px}
+.facts div:first-child{padding-left:0}
+.facts div+div{border-left:1px solid var(--line)}
+.facts dt{font:var(--fact) var(--head);line-height:1.15}
+.facts dd{font-size:16px;margin-top:3px;opacity:.85}
+
+section{padding-block:clamp(64px,9vw,120px)}
+h2{font-size:var(--h2);line-height:1.08}
+.lead{margin-top:14px;max-width:38em;font-size:18px}
+.bar{display:none}
+footer{padding:26px 0 34px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@media(max-width:820px){
+  .hero{min-height:0}
+  .top nav{display:none}
+  .top{position:absolute;left:0;right:0;padding-block:16px}
+  .pic{position:relative;inset:auto;height:clamp(270px,43svh,400px)}
+  .right .say>div{margin:0}
+  .say{margin:0 auto;padding-block:8px 26px}
+  .say p{font-size:17px;margin-top:14px}
+  .acts{margin-top:22px}.acts .btn{flex:1 1 auto}
+  .facts dl{grid-template-columns:1fr}
+  .facts div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0}
+  .facts div+div{border-left:0;border-top:1px solid var(--line)}
+  .facts dt{font-size:20px;white-space:nowrap}.facts dd{margin:0;text-align:right}
+  .bar{display:flex;position:fixed;z-index:20;left:0;right:0;bottom:0;align-items:center;gap:14px;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--bar);color:var(--bar-ink);transition:transform .25s}
+  .bar.off{transform:translateY(110%);visibility:hidden}
+  .bar span{flex:1;line-height:1.25;font-size:15px}.bar b{display:block;font-size:18px}
+  .bar .btn{min-height:48px;padding:0 20px}
+  footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pic img{animation:none}*{transition:none!important}}
