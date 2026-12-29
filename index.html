@@ -158,9 +158,9 @@ footer{position:absolute;inset:auto 0 0;display:flex;flex-wrap:wrap;gap:10px 32p
 /* конец страницы: обсудить проект */
 .talk{display:grid;gap:12px;justify-items:stretch;max-width:430px}.talk .btn{justify-content:center;padding:22px 26px;font-size:20px}.talk .btn+.btn{background:#fff;color:var(--ink)}.talk .btn+.btn:hover{background:var(--ink);color:#fff}
 
-/* гора: человек идёт по маршруту сам, по времени */
+/* гора: человек уже наверху, к нему быстро бежит линия */
 .map path{transition:none}.map .way0{stroke:#fff;opacity:.85;stroke-dasharray:.004 .008;stroke-dashoffset:0;stroke-width:4}.map .camp,.map.in .camp{transform:scale(.62);background:#fff;border-color:#fff;transition:transform .5s var(--e),border-color .3s;transition-delay:0s}.map .camp.on{transform:scale(1.15);border-color:var(--red)}.camp::before{content:"";position:absolute;inset:-5px;border-radius:50%;border:3px solid var(--red);opacity:0}.camp.on::before{animation:ring 1s ease-out}@keyframes ring{from{opacity:1}to{transform:scale(4.2);opacity:0}}
-.map .top-man,.map.in .top-man{opacity:1;transition:none;left:0;top:0;transform-origin:8% 100%;will-change:transform}
+.map .top-man{opacity:1;transform:none;transition:none}
 .steps li{transition:opacity .5s}.steps li h3{transition:color .4s,transform .5s var(--e);transform-origin:0 50%}.steps.run li{opacity:.5}.steps.run li.on{opacity:1}.steps li.now h3{color:var(--red);transform:translateX(8px)}
 /* тарифы в цветах своих макетов */
 .p2{--c:#0b0d0a}.p3{--c:linear-gradient(105deg,#050805 0 30%,#12300a 68%,#2c6606)}.p2 .btn{background:#c6ff33;color:#0b0d0a}.p3 .btn{background:#a4f20d;color:#0c1f05}.p2 .btn:hover,.p3 .btn:hover{background:#fff;color:#0b0d0a}
@@ -462,29 +462,20 @@ if (matchMedia("(hover:hover) and (pointer:fine)").matches && !reduce) {
   Object.values(box).forEach(w => { io.observe(q(".d", w)); ["pointerdown", "keydown"].forEach(ev => w.addEventListener(ev, () => w.dataset.touched = 1)); });
 })();
 
-/* гора: навёл мышь (или остановился на блоке) и человек поднимается сам; навёл на шаг и он идёт к этому лагерю */
+/* гора: человек уже стоит наверху, при наведении к нему быстро бежит линия */
 (() => {
-  const sec = document.getElementById("process"), map = document.getElementById("map"), line = map.querySelector("path"), man = map.querySelector(".top-man"), camps = [...map.querySelectorAll(".camp")], ol = sec.querySelector(".steps"), li = [...ol.children];
+  const sec = document.getElementById("process"), map = document.getElementById("map"), line = map.querySelector("path"), camps = [...map.querySelectorAll(".camp")], ol = sec.querySelector(".steps"), li = [...ol.children];
   const base = line.cloneNode(); base.setAttribute("class", "way0"); line.before(base);
-  const len = line.getTotalLength(), at = t => line.getPointAtLength(len * t);
-  const find = x => { let a = 0, b = 1; for (let i = 0; i < 24; i++) { const m = (a + b) / 2; at(m).x / 27.2 < x ? a = m : b = m; } return a; };
-  const stop = [4.4, 26.7, 48.6].map(find).concat(1); let t = 0, goal = 0, raf = 0, last = 0, ran = false, away = false, still = 0;
-  const put = moving => {
-    const p = at(t), w = man.offsetWidth, h = man.offsetHeight, s = .5 + .5 * t, bob = moving ? Math.abs(Math.sin(t * 60)) * h * .035 : 0;
-    man.style.transform = `translate3d(${p.x / 2720 * map.clientWidth - w * .08}px,${p.y / 1536 * map.clientHeight - h - bob}px,0) scale(${s}) rotate(${moving ? Math.sin(t * 60) * 1.6 : 0}deg)`;
-    line.style.strokeDashoffset = 1 - t; let k = -1; stop.forEach((x, i) => { const on = ran && t >= x - .004; if (on) k = i; li[i].classList.toggle("on", on); if (camps[i]) camps[i].classList.toggle("on", on); }); li.forEach((e, i) => e.classList.toggle("now", i === k));
-  };
-  const step = n => { const dt = Math.min(.05, (n - last) / 1000); last = n; const d = goal - t, v = Math.min(1, Math.abs(d) * 9 + .12) * dt / 4.6; t = Math.abs(d) <= v ? goal : t + Math.sign(d) * v; put(t !== goal); raf = t !== goal ? requestAnimationFrame(step) : 0; };
-  const go = g => { goal = g; ran = true; ol.classList.add("run"); if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); } };
-  const climb = () => { clearTimeout(still); if (reduce) return; if (!ran || (away && t === 1)) { t = 0; away = false; go(1); } };
-  if (reduce) { ran = true; t = goal = 1; }
-  put(false); new ResizeObserver(() => put(false)).observe(map); man.addEventListener("load", () => put(false));
-  sec.addEventListener("pointermove", e => { if (e.pointerType === "mouse" && (e.movementX || e.movementY)) climb(); });
+  const len = line.getTotalLength(), find = x => { let a = 0, b = 1; for (let i = 0; i < 24; i++) { const m = (a + b) / 2; line.getPointAtLength(len * m).x / 27.2 < x ? a = m : b = m; } return a; };
+  const stop = [4.4, 26.7, 48.6].map(find).concat(1), TIME = 1100; let t0 = 0, ran = false, away = false, busy = false, still = 0;
+  const put = t => { line.style.strokeDashoffset = 1 - t; stop.forEach((x, i) => { const on = ran && t >= x - .004; li[i].classList.toggle("on", on); if (camps[i]) camps[i].classList.toggle("on", on); }); li[3].classList.toggle("now", ran && t === 1); };
+  const step = n => { const p = Math.min(1, Math.max(0, (n - t0) / TIME)), e = p < .5 ? 2 * p * p : 1 - (2 - 2 * p) ** 2 / 2; put(p === 1 ? 1 : e); if (p < 1) requestAnimationFrame(step); else busy = false; };
+  const go = () => { clearTimeout(still); if (reduce || busy || (ran && !away)) return; ran = busy = true; away = false; ol.classList.add("run"); t0 = performance.now(); requestAnimationFrame(step); };
+  if (reduce) ran = true; put(reduce ? 1 : 0);
+  sec.addEventListener("pointermove", e => { if (e.pointerType === "mouse" && (e.movementX || e.movementY)) go(); });
   sec.addEventListener("pointerleave", () => { away = true; });
-  li.forEach((e, i) => { e.addEventListener("pointerenter", ev => { if (ev.pointerType === "mouse" && ran && !reduce) go(stop[i]); }); e.addEventListener("click", () => reduce || go(stop[i])); });
-  ol.addEventListener("pointerleave", () => { if (ran && !reduce) go(1); });
-  /* палец или неподвижная мышь: стартуем, когда блок задержался на экране */
-  new IntersectionObserver(([e]) => { clearTimeout(still); if (e.isIntersecting && !ran) still = setTimeout(climb, 900); }, { threshold:.55 }).observe(map);
+  /* палец или неподвижная мышь: стартуем, когда блок показался */
+  new IntersectionObserver(([e]) => { clearTimeout(still); if (e.isIntersecting && !ran) still = setTimeout(go, 350); }, { threshold:.5 }).observe(map);
 })();
 </script>
 </body>
