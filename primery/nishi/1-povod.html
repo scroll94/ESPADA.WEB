@@ -1,0 +1,98 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Повод. Цветы с доставкой за два часа</title><meta name="description" content="Скажите, зачем нужны цветы. Букет, цена и слова для открытки уже готовы.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Golos+Text:wght@400;500;600&family=Noto+Serif+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0f2b20;--g2:#173b2d;--t:#edf4ec;--m:#a9c2b1;--p:#ff9fb6}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--g);color:var(--t);font:400 17px/1.5 'Golos Text',sans-serif}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+::selection{background:var(--p);color:var(--g)}
+h1,h2{font-family:'Noto Serif Display',serif;font-weight:400;line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,72px)}
+.hero{display:grid;grid-template-columns:1fr 44vw;min-height:calc(100svh - 40px)}
+.l{padding:28px clamp(20px,3.4vw,52px) 36px;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.logo{font:italic 400 30px/1 'Noto Serif Display',serif;color:var(--t);text-decoration:none}header p{color:var(--m);font-size:15px}
+h1{font-size:clamp(24px,2.3vw,36px);margin:auto 0 8px;padding-top:28px;color:var(--m)}
+.why-l{display:flex;flex-direction:column;align-items:flex-start;margin-bottom:auto}
+.why-l button{background:none;border:0;padding:0;font:italic 400 clamp(40px,min(5.6vw,10vh),92px)/1.1 'Noto Serif Display',serif;letter-spacing:-.025em;color:#648d78;text-align:left;transition:color .25s}
+.why-l button:hover{color:var(--m)}.why-l button[aria-pressed=true]{color:var(--p)}
+.buy{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:28px}
+.cta{background:var(--p);color:#2b0a14;border:0;font-weight:600;font-size:18px;min-height:58px;padding:0 30px;text-decoration:none;display:inline-flex;align-items:center;transition:background .2s}.cta:hover{background:#ffc0cf}
+.buy p{font-size:16px;color:var(--m);max-width:30ch}.buy b{color:var(--t);font-weight:500}
+.ph{position:relative;overflow:hidden;background:#0a1f17}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}.ph img.on{opacity:1}
+.tag{position:absolute;left:0;bottom:0;background:var(--g);padding:16px 26px 14px clamp(20px,2vw,30px);font-size:16px}.tag b{display:block;font:400 26px/1.2 'Noto Serif Display',serif}
+main section{padding:clamp(72px,9vw,140px) clamp(20px,3.4vw,52px)}
+#order{background:#f6d9df;color:#2b0a14}
+#order h2{max-width:14ch;margin-bottom:clamp(32px,4vw,60px)}
+.o{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,90px);align-items:start}
+.card{background:#fffdf9;padding:clamp(24px,3vw,46px);aspect-ratio:1.45;display:flex;flex-direction:column;transform:rotate(-1.6deg);box-shadow:0 24px 50px -24px #8a3b4f}
+.card textarea{flex:1;border:0;background:none;resize:none;font:500 clamp(24px,2.5vw,37px)/1.2 Caveat,cursive;color:#23346b;outline-offset:8px;width:100%}
+.hint{margin-top:30px;max-width:46ch;font-size:16px}.hint button{background:none;border:0;border-bottom:1px solid;padding:8px 0 2px;font-weight:600}
+fieldset{border:0;padding:0;margin-bottom:34px}legend{font-weight:600;margin-bottom:12px;font-size:18px}
+.sz{display:grid;grid-template-columns:repeat(3,1fr);align-items:end;gap:8px}
+.sz label{cursor:pointer;text-align:center;font-size:16px;line-height:1.3;padding:10px 0 12px;border-bottom:4px solid transparent}.sz input,.tm input{position:absolute;opacity:0}
+.sz label:has(:checked){border-color:#c22953}.sz label:has(:focus-visible),.tm label:has(:focus-visible){outline:3px solid #c22953}
+.sz i{display:block;margin:0 auto 12px;border-radius:50%;background-size:cover;background-position:center 35%}.sz b{display:block;font-size:19px}
+.tm{display:flex;flex-wrap:wrap;gap:0}.tm label{cursor:pointer;padding:13px 18px;border:1px solid #2b0a14;margin:0 -1px -1px 0}.tm label:has(:checked){background:#2b0a14;color:#fff}
+.sum{border-top:1px solid #2b0a14;padding-top:22px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.sum strong{font:400 48px/1 'Noto Serif Display',serif}
+#order .cta{background:#b51f49;color:#fff}#order .cta:hover{background:#93163a}.sum p{flex-basis:100%;font-size:16px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border-top:2px solid var(--p)}
+.steps li{padding:20px 24px 0 0;position:relative}.steps li:before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--p)}
+.steps time{font:400 clamp(34px,3.6vw,54px)/1 'Noto Serif Display',serif;display:block;margin-bottom:10px}.steps p{color:var(--m)}
+#life{background:var(--g2)}.life{margin-top:48px;border:0;border-collapse:collapse;width:100%}
+.life th,.life td{padding:13px 0;font-weight:400;text-align:left}.life th{width:clamp(120px,20vw,280px);font-size:clamp(18px,1.8vw,24px)}.life .b{display:flex;align-items:center;gap:14px}.life i{height:26px;background:linear-gradient(90deg,var(--p) var(--a),#8d5f6d var(--a));width:var(--w);max-width:calc(100% - 100px)}
+.life+p{color:var(--m);max-width:60ch;margin-top:26px}
+.shop{display:grid;grid-template-columns:1.3fr 1fr;padding:0!important}.shop img{width:100%;height:100%;min-height:440px;object-fit:cover}.shop div{padding:clamp(40px,6vw,90px) clamp(20px,4vw,60px);align-self:center}.shop p{margin:20px 0 28px;color:var(--m)}
+.bar{display:none}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.ph{height:39svh;min-height:270px;order:-1}.l{padding-top:20px}header p{display:none}h1{margin-top:0;padding-top:18px}.why-l button{font-size:clamp(31px,9.3vw,46px);line-height:1.16}.why-l{margin:0}.buy .cta{display:none}.buy{margin-top:16px}
+.logo{position:absolute;top:40px;left:0;z-index:2;font-size:28px;background:var(--g);padding:10px 20px 12px}
+.o,.shop,.steps{grid-template-columns:1fr}.card{aspect-ratio:1.25}.steps{border:0;border-left:2px solid var(--p);margin-left:7px;gap:30px}.steps li{padding:0 0 0 26px}.steps li:before{left:-8px;top:10px}.shop img{min-height:260px}.life th{width:128px;font-size:17px}.life i{max-width:calc(100% - 112px)}
+.bar{display:flex;position:sticky;bottom:0;z-index:20;background:var(--g);padding:10px 16px calc(10px + env(safe-area-inset-bottom));align-items:center;justify-content:space-between;gap:12px}.bar b{font-weight:500;font-size:20px}.bar .cta{min-height:50px;padding:0 24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<main><section class="hero" style="padding:0"><div class="l"><header><a class="logo" href="#top">Повод</a><p>Астана, каждый день с 8 до 21</p></header>
+<h1>Нужны цветы, чтобы</h1><div class="why-l" id="why"></div>
+<div class="buy" id="buy"><a class="cta" href="#order">Собрать за <span class="pr" style="margin-left:.3em"></span></a><p id="eta"></p></div></div>
+<div class="ph" id="ph"></div></section>
+<section id="order"><h2>Слова уже есть. Поправьте под себя</h2><div class="o"><div><div class="card" id="card"><textarea aria-label="Текст открытки" maxlength="160"></textarea></div><p class="hint"><span id="tip"></span><br><button type="button" id="other">Другой вариант текста</button></p></div>
+<form id="f"><fieldset id="sizes"><legend>Размер букета</legend><div class="sz"></div></fieldset><fieldset><legend>Когда привезти</legend><div class="tm"></div></fieldset>
+<div class="sum"><strong class="pr"></strong><button class="cta">Заказать в WhatsApp</button><p>Доставка по городу и открытка уже в цене. Платите после того, как увидите фото готового букета.</p></div></form></div></section>
+<section id="path"><h2>Если написать прямо сейчас</h2><ol class="steps"></ol></section>
+<section id="life"><h2>Сколько они простоят</h2><table class="life"></table><p>Это обычный срок в чистой воде, вдали от батареи. Подрежьте стебли наискосок и меняйте воду раз в два дня: так букет проживёт ближе к верхней границе.</p></section>
+<section class="shop"><img src="img/f-shop.webp" alt="Цветочная витрина с вёдрами роз, пионов и гортензий"><div><h2>Хотите выбрать сами?</h2><p>Приезжайте. Соберём при вас и не будем стоять над душой.<br>Астана, адрес вашего магазина</p><a class="cta" href="#why">Вернуться к поводам</a></div></section></main>
+<div class="bar"><b class="pr"></b><a class="cta" href="#order">Собрать букет</a></div>
+<script src="common.js"></script><script>
+const P=[
+{v:'извиниться',img:'b3',n:'Розовые пионы',p:16900,tip:'Коротко и без «но». Оправдания в открытке читаются хуже, чем молчание.',w:['Прости. Ты для меня важнее, чем последнее слово в том споре.','Я был не прав. Не прошу сразу простить. Просто хочу, чтобы ты это знала.']},
+{v:'признаться',img:'b2',n:'Красные розы и гипсофила',p:18900,tip:'Одна деталь, которую заметили только вы, сильнее любого комплимента.',w:['Мне не нужен был повод. Мой повод — ты.','Ты смеёшься, и все слова вылетают из головы. Поэтому пишу.']},
+{v:'поздравить маму',img:'b1',n:'Кустовые розы в бумаге',p:14900,tip:'Вспомните что-то из детства. Такую открытку она оставит себе.',w:['Мама, спасибо за всё, что в детстве казалось обычным. Теперь я понимаю.','Мам, ты всегда говорила «не надо тратиться». Надо.']},
+{v:'сказать спасибо',img:'b5',n:'Яркий сборный букет',p:15900,tip:'Напишите, за что именно. «Спасибо за всё» забывается, «спасибо за вторник» нет.',w:['Вы помогли, когда могли не помогать. Я это помню.','Спасибо. Без вас это заняло бы вдвое больше сил.']},
+{v:'просто так',img:'b4',n:'Бело-розовые тюльпаны',p:9900,tip:'Самый недооценённый повод: цветов в этот день не ждут.',w:['Сегодня обычный день. Пусть будет чуть лучше.','Ничего не случилось. Просто думаю о тебе.']}];
+const Z=[['Скромный',.7,84],['Как на фото',1,118],['С размахом',1.75,158]];
+let cur=0,size=1,wi=0,when;
+const h=localHour(),open=h>=8&&h<19,ta=$('#card textarea');
+const slots=open?['Сегодня к '+hhmm(Math.ceil((h+2)*4)/4),...(h<16?['Сегодня вечером, 19–21']:[]),'Завтра с утра']:[(h<8?'Сегодня':'Завтра')+' к 10:00',(h<8?'Сегодня':'Завтра')+' вечером, 19–21'];
+$('#why').innerHTML=P.map((x,i)=>`<button type="button" aria-pressed="false" data-i="${i}">${x.v}</button>`).join('');
+$('#ph').innerHTML=P.map(x=>`<img src="img/f-${x.img}.webp" alt="${x.n}">`).join('')+'<p class="tag" aria-live="polite"></p>';
+$('.sz').innerHTML=Z.map((z,i)=>`<label><input type="radio" name="z" value="${i}" ${i==1?'checked':''}><i style="width:min(${z[2]}px,${z[2]/4.6}vw);height:min(${z[2]}px,${z[2]/4.6}vw);min-width:${z[2]*.62}px;min-height:${z[2]*.62}px"></i>${z[0]}<b></b></label>`).join('');
+$('.tm').innerHTML=slots.map((s,i)=>`<label><input type="radio" name="t" value="${s}" ${i?'':'checked'}>${s}</label>`).join('');
+const price=i=>Math.round(P[cur].p*Z[i][1]/100)*100;
+function money(){$$('.pr').forEach(e=>e.textContent=tg(price(size)))}
+function pick(i){cur=i;wi=0;const x=P[i];$$('#why button').forEach((b,j)=>b.setAttribute('aria-pressed',j==i));$$('#ph img').forEach((m,j)=>m.classList.toggle('on',j==i));$('.tag').innerHTML='<b>'+x.n+'</b>'+tg(x.p)+' с доставкой';$('#tip').textContent=x.tip;ta.value=x.w[0];$$('.sz label').forEach((l,j)=>{$('i',l).style.backgroundImage=`url(img/f-${x.img}.webp)`;$('b',l).textContent=tg(price(j))});money()}
+$('#why').onclick=e=>{const b=e.target.closest('button');b&&pick(+b.dataset.i)};
+$('.sz').onchange=e=>{size=+e.target.value;money()};
+$('#other').onclick=()=>{wi=(wi+1)%P[cur].w.length;ta.value=P[cur].w[wi]};
+$('#eta').innerHTML=open?`Закажете сейчас, привезём <b>сегодня к ${hhmm(Math.ceil((h+2)*4)/4)}</b>`:`${h<8?"Ещё рано":"На сегодня уже поздно"}, флористы отдыхают. Привезём <b>${h<8?'сегодня':'завтра'} к 10:00</b>`;
+const s0=open?h:8,D=[[0,'Вы пишете нам. Адрес можно уточнить позже.'],[.25,'Флорист собирает букет и подписывает открытку.'],[.75,'Присылаем фото. Не нравится — пересоберём.'],[2,'Курьер у двери. Пишем вам, что вручили.']];
+$('.steps').innerHTML=D.map((d,i)=>`<li><time>${!open&&!i?'Сейчас':hhmm(s0+d[0])}</time><p>${d[1]}</p></li>`).join('');
+$('.life').innerHTML=[['Хризантемы',14,21],['Гвоздики',14,21],['Альстромерии',10,14],['Розы',7,10],['Пионы',5,7],['Тюльпаны',5,7]].map(([n,a,b])=>`<tr><th scope="row">${n}</th><td><div class="b"><i style="--w:${b/21*100}%;--a:${a/b*100}%"></i><span style="white-space:nowrap">${a}–${b} ${plural(b,'день','дня','дней')}</span></div></td></tr>`).join('');
+$('#f').onsubmit=e=>{e.preventDefault();wa(`Здравствуйте! Нужны цветы, чтобы ${P[cur].v}.\n${P[cur].n}, размер «${Z[size][0].toLowerCase()}»: ${tg(price(size))}\nКогда: ${$('[name=t]:checked').value}\nОткрытка: «${ta.value}»`)};
+pick(0);
+whyTour([['#why','Спрашиваем повод, а не цветок','Человек редко знает сорта. Зато он точно знает, зачем пришёл. Один клик вместо каталога на сто позиций.'],
+['#ph','Тёмно-зелёный фон — наша «лампа над помидорами»','Зелёный и розово-красный стоят напротив друг друга в цветовом круге. Рядом с тёмной зеленью лепестки кажутся ярче, хотя фото никто не перекрашивал.'],
+['#card','Открытка уже написана','Многие застревают на вопросе «что написать». Готовый текст снимает последнюю заминку, а правка делает его своим.'],
+['#sizes','Три размера, средний уже выбран','Крайние варианты задают рамку: средний выглядит разумным. Диаметр кружков показывает разницу без слов.'],
+['#path','Настоящее время вместо «быстрая доставка»','Часы считаются от текущей минуты. Точное «в 16:05» убедительнее слова «быстро», а фото до оплаты снимает страх «привезут не то».']]);
+</script></body></html>

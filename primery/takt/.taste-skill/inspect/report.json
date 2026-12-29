@@ -1,0 +1,2424 @@
+{
+ "url": "index.html",
+ "at": "2026-11-04T14:39:09.853Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.79,
+    0.65,
+    0.44,
+    0.77,
+    0.78,
+    0.65,
+    0.38,
+    0.73,
+    0.83
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 0,
+    "transitions": 38,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7727,
+     "screens": 8.6,
+     "words": 729,
+     "img": 14,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 10,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "board-b.jpg",
+      "die.jpg",
+      "ram.jpg",
+      "board-a.jpg",
+      "socket.jpg",
+      "mobo.jpg",
+      "mobo.jpg",
+      "socket.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+     "words": 4,
+     "chars": 18,
+     "lines": 2,
+     "size": 77.8,
+     "vw": 5.4,
+     "font": "Jost",
+     "weight": 700,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.41,
+     "top": 270,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+     "words": 4,
+     "lines": 2,
+     "size": 77.8,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "ТАКТ",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 33.6,
+      "vw": 2.3,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 131,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+      "words": 4,
+      "chars": 18,
+      "lines": 2,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 270,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "СРАВНИ ЖЕЛЕЗО",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 1073,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ставим процессор под твою задачу, память с запасом и плату с местом под апгрейд, а потом сутки гоняем под нагрузкой.",
+      "words": 20,
+      "chars": 116,
+      "lines": 3,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Jost",
+      "weight": 500,
+      "tracking": -0.01,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 1971,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "СБОРКИ",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 177.7,
+      "vw": 12.3,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.8,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.55,
+      "top": 2428,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "СБОРКА",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 3861,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "ПОД КЛЮЧ",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.54,
+      "top": 3861,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "за сборку 15 000 ₸",
+      "words": 5,
+      "chars": 18,
+      "lines": 1,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 4407,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "готовый ПК от 177 000 ₸",
+      "words": 6,
+      "chars": 23,
+      "lines": 1,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.31,
+      "top": 4487,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "КАК ЭТО РАБОТАЕТ",
+      "words": 3,
+      "chars": 16,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 4801,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "ЧАСТЫЕ ВОПРОСЫ",
+      "words": 2,
+      "chars": 14,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 5633,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "НЕ ЗНАЕШЬ, ЧТО ВЫБРАТЬ?",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 6409,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Т А К Т",
+      "words": 4,
+      "chars": 7,
+      "lines": 1,
+      "size": 244.8,
+      "vw": 17,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 7325,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 3,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      19,
+      26,
+      34,
+      36,
+      64,
+      78,
+      178,
+      245
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 19,
+      "leading": 1.4,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 53,
+     "max": {
+      "size": 244.8,
+      "vw": 17,
+      "font": "Jost",
+      "text": "Т"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.05,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#b4bbc0",
+     "bodyBgHsl": {
+      "h": 205,
+      "s": 0.09,
+      "l": 0.73
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#c4cace",
+       "top": 32,
+       "hsl": {
+        "h": 204,
+        "s": 0.09,
+        "l": 0.79
+       }
+      },
+      {
+       "color": "#1f4a30",
+       "top": 32,
+       "hsl": {
+        "h": 144,
+        "s": 0.41,
+        "l": 0.21
+       }
+      },
+      {
+       "color": "#dccb9f",
+       "top": 3818,
+       "hsl": {
+        "h": 43,
+        "s": 0.47,
+        "l": 0.74
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1c1c1c",
+       "share": 0.5
+      },
+      {
+       "color": "#e6ebe3",
+       "share": 0.32
+      },
+      {
+       "color": "#373f45",
+       "share": 0.15
+      },
+      {
+       "color": "#b4bbc0",
+       "share": 0.02
+      },
+      {
+       "color": "#1f4a30",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#1f4a30",
+      "hsl": {
+       "h": 144,
+       "s": 0.41,
+       "l": 0.21
+      },
+      "fg": "#e6ebe3"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Сравнить процессоры"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 11,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.44
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 900,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7727,
+    "margins": {
+     "left": 32,
+     "right": 62
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 0,
+      "height": 900,
+      "words": 50,
+      "media": 1,
+      "middle": 63,
+      "heading": {
+       "text": "ПК под твою задачу",
+       "size": 78,
+       "tag": "h1"
+      },
+      "left": 75,
+      "right": 32,
+      "textLeft": 75,
+      "textRight": 243,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#compare.sec.wrap",
+      "tag": "section",
+      "top": 1073,
+      "height": 725,
+      "words": 163,
+      "media": 0,
+      "middle": 66,
+      "heading": {
+       "text": "Игры",
+       "size": 26,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 100,
+      "textLeft": 32,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.wrap",
+      "tag": "section",
+      "top": 1971,
+      "height": 285,
+      "words": 30,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "с местом под апгрейд, а потом сутки гоняем под наг",
+       "size": 36,
+       "tag": "p"
+      },
+      "left": 32,
+      "right": 325,
+      "textLeft": 32,
+      "textRight": 325,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#builds.sec.wrap",
+      "tag": "section",
+      "top": 2428,
+      "height": 1217,
+      "words": 141,
+      "media": 1,
+      "middle": 45,
+      "heading": {
+       "text": "Игры в Full HD",
+       "size": 26,
+       "tag": "summary"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 329,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": true
+     },
+     {
+      "sel": "section#price.sec",
+      "tag": "section",
+      "top": 3818,
+      "height": 810,
+      "words": 92,
+      "media": 0,
+      "middle": 111,
+      "heading": {
+       "text": "Сборка",
+       "size": 64,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 62,
+      "textLeft": 32,
+      "textRight": 62,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.wrap",
+      "tag": "section",
+      "top": 4801,
+      "height": 660,
+      "words": 43,
+      "media": 3,
+      "middle": 85,
+      "heading": null,
+      "left": 32,
+      "right": 77,
+      "textLeft": 32,
+      "textRight": 209,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec.wrap",
+      "tag": "section",
+      "top": 5633,
+      "height": 552,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Какая гарантия?",
+       "size": 26,
+       "tag": "summary"
+      },
+      "left": 522,
+      "right": 403,
+      "textLeft": 522,
+      "textRight": 403,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#order.sec",
+      "tag": "section",
+      "top": 6358,
+      "height": 423,
+      "words": 34,
+      "media": 1,
+      "middle": 62,
+      "heading": {
+       "text": "Не знаешь, что выбрать?",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 508,
+      "textLeft": 292,
+      "textRight": 538,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.sec",
+      "tag": "footer",
+      "top": 6953,
+      "height": 773,
+      "words": 104,
+      "media": 0,
+      "middle": 28,
+      "heading": null,
+      "left": 32,
+      "right": 48,
+      "textLeft": 32,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 7252,
+      "height": 412
+     }
+    ],
+    "h1s": [
+     {
+      "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+      "size": 78,
+      "top": 270,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 658,
+      "n": 12
+     },
+     {
+      "x": 32,
+      "n": 10
+     },
+     {
+      "x": 75,
+      "n": 2
+     },
+     {
+      "x": 292,
+      "n": 2
+     },
+     {
+      "x": 382,
+      "n": 2
+     },
+     {
+      "x": 632,
+      "n": 2
+     },
+     {
+      "x": 848,
+      "n": 2
+     },
+     {
+      "x": 54,
+      "n": 1
+     },
+     {
+      "x": 732,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 34,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.06,
+    "voidBox": {
+     "x": 540,
+     "y": 480,
+     "w": 180,
+     "h": 420
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.92,
+    0.49,
+    0.71,
+    0.92,
+    0.88,
+    0.78,
+    0.77,
+    0.82,
+    0.81
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 0,
+    "transitions": 38,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 8303,
+     "screens": 8.1,
+     "words": 708,
+     "img": 14,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "mobo.jpg",
+      "socket.jpg",
+      "board-a.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+     "words": 4,
+     "chars": 18,
+     "lines": 1,
+     "size": 41.6,
+     "vw": 5.4,
+     "font": "Jost",
+     "weight": 700,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.89,
+     "top": 727,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+     "words": 4,
+     "lines": 1,
+     "size": 41.6,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "ТАКТ",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 646,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 41.6,
+      "vw": 5.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 727,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "СРАВНИ ЖЕЛЕЗО",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 1248,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "СБОРКИ",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 164.5,
+      "vw": 21.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.8,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 3089,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "СБОРКА",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 4416,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "ПОД КЛЮЧ",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.54,
+      "top": 4416,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "за сборку 15 000 ₸",
+      "words": 5,
+      "chars": 18,
+      "lines": 2,
+      "size": 41.6,
+      "vw": 5.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 5138,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "готовый ПК от 177 000 ₸",
+      "words": 6,
+      "chars": 23,
+      "lines": 2,
+      "size": 41.6,
+      "vw": 5.4,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.31,
+      "top": 5138,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "КАК ЭТО РАБОТАЕТ",
+      "words": 3,
+      "chars": 16,
+      "lines": 2,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 5421,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "ЧАСТЫЕ ВОПРОСЫ",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 6265,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "НЕ ЗНАЕШЬ, ЧТО ВЫБРАТЬ?",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 45.4,
+      "vw": 5.9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.55,
+      "top": 7033,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Т А К Т",
+      "words": 4,
+      "chars": 7,
+      "lines": 1,
+      "size": 130.6,
+      "vw": 17,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 7859,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      18,
+      23,
+      24,
+      27,
+      42,
+      45,
+      131,
+      165
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 17.9,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.8
+     },
+     "measureChars": 46,
+     "max": {
+      "size": 164.5,
+      "vw": 21.4,
+      "font": "Jost",
+      "text": "Сборки"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.04,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#b4bbc0",
+     "bodyBgHsl": {
+      "h": 205,
+      "s": 0.09,
+      "l": 0.73
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#c4cace",
+       "top": 566,
+       "hsl": {
+        "h": 204,
+        "s": 0.09,
+        "l": 0.79
+       }
+      },
+      {
+       "color": "#1f4a30",
+       "top": 17,
+       "hsl": {
+        "h": 144,
+        "s": 0.41,
+        "l": 0.21
+       }
+      },
+      {
+       "color": "#dccb9f",
+       "top": 4388,
+       "hsl": {
+        "h": 43,
+        "s": 0.47,
+        "l": 0.74
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1c1c1c",
+       "share": 0.52
+      },
+      {
+       "color": "#e6ebe3",
+       "share": 0.31
+      },
+      {
+       "color": "#373f45",
+       "share": 0.15
+      },
+      {
+       "color": "#b4bbc0",
+       "share": 0.01
+      },
+      {
+       "color": "#1f4a30",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#1f4a30",
+      "hsl": {
+       "h": 144,
+       "s": 0.41,
+       "l": 0.21
+      },
+      "fg": "#e6ebe3"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Сравнить процессоры"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.54
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 1136,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 8303,
+    "margins": {
+     "left": 17,
+     "right": 17
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 0,
+      "height": 1136,
+      "words": 32,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 17,
+      "right": 17,
+      "textLeft": 41,
+      "textRight": 234,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#compare.sec.wrap",
+      "tag": "section",
+      "top": 1248,
+      "height": 1382,
+      "words": 163,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 17,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.wrap",
+      "tag": "section",
+      "top": 2743,
+      "height": 235,
+      "words": 30,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 17,
+      "right": 191,
+      "textLeft": 17,
+      "textRight": 191,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#builds.sec.wrap",
+      "tag": "section",
+      "top": 3089,
+      "height": 1186,
+      "words": 136,
+      "media": 0,
+      "middle": 14,
+      "heading": null,
+      "left": 17,
+      "right": 39,
+      "textLeft": 17,
+      "textRight": 39,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#price.sec",
+      "tag": "section",
+      "top": 4388,
+      "height": 922,
+      "words": 92,
+      "media": 0,
+      "middle": 36,
+      "heading": {
+       "text": "Сборка",
+       "size": 45,
+       "tag": "h3"
+      },
+      "left": 17,
+      "right": 19,
+      "textLeft": 17,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.wrap",
+      "tag": "section",
+      "top": 5421,
+      "height": 732,
+      "words": 43,
+      "media": 3,
+      "middle": 44,
+      "heading": null,
+      "left": 17,
+      "right": 33,
+      "textLeft": 17,
+      "textRight": 33,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec.wrap",
+      "tag": "section",
+      "top": 6265,
+      "height": 622,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 41,
+      "right": 273,
+      "textLeft": 41,
+      "textRight": 273,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#order.sec",
+      "tag": "section",
+      "top": 6998,
+      "height": 380,
+      "words": 34,
+      "media": 1,
+      "middle": 40,
+      "heading": {
+       "text": "Не знаешь, что выбрать?",
+       "size": 45,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 158,
+      "textLeft": 158,
+      "textRight": 188,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.sec",
+      "tag": "footer",
+      "top": 7490,
+      "height": 813,
+      "words": 104,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 17,
+      "right": 22,
+      "textLeft": 17,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 4764,
+      "height": 368
+     },
+     {
+      "top": 7788,
+      "height": 452
+     }
+    ],
+    "h1s": [
+     {
+      "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+      "size": 42,
+      "top": 727,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 17,
+      "n": 10
+     },
+     {
+      "x": 39,
+      "n": 9
+     },
+     {
+      "x": 158,
+      "n": 2
+     },
+     {
+      "x": 204,
+      "n": 2
+     },
+     {
+      "x": 337,
+      "n": 2
+     },
+     {
+      "x": 452,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.92,
+    0.54,
+    0.76,
+    0.61,
+    0.84,
+    0.71,
+    1,
+    0.6,
+    0.64,
+    0.73,
+    0.86,
+    0.99
+   ],
+   "motion": {
+    "elements": 38,
+    "css": 0,
+    "transitions": 38,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 9665,
+     "screens": 11.5,
+     "words": 708,
+     "img": 14,
+     "video": 0,
+     "canvas": 1,
+     "svg": 0,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "mobo.jpg",
+      "socket.jpg",
+      "board-a.jpg",
+      "die.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+     "words": 4,
+     "chars": 18,
+     "lines": 2,
+     "size": 35.1,
+     "vw": 9,
+     "font": "Jost",
+     "weight": 700,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.79,
+     "top": 559,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+     "words": 4,
+     "lines": 2,
+     "size": 35.1,
+     "font": "Jost"
+    },
+    "headings": [
+     {
+      "text": "ТАКТ",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 495,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+      "words": 4,
+      "chars": 18,
+      "lines": 2,
+      "size": 35.1,
+      "vw": 9,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 559,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "СРАВНИ ЖЕЛЕЗО",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1176,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "СБОРКИ",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 80.2,
+      "vw": 20.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.8,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3403,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "ПОД КЛЮЧ",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4741,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "готовый ПК от 177 000 ₸",
+      "words": 6,
+      "chars": 23,
+      "lines": 2,
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.61,
+      "top": 5133,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "СБОРКА",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 5332,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "за сборку 15 000 ₸",
+      "words": 5,
+      "chars": 18,
+      "lines": 2,
+      "size": 41.6,
+      "vw": 10.7,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 5724,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "КАК ЭТО РАБОТАЕТ",
+      "words": 3,
+      "chars": 16,
+      "lines": 2,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.62,
+      "top": 6007,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "ЧАСТЫЕ ВОПРОСЫ",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 7263,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "НЕ ЗНАЕШЬ, ЧТО ВЫБРАТЬ?",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 33.3,
+      "vw": 8.5,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 8034,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Т А К Т",
+      "words": 4,
+      "chars": 7,
+      "lines": 1,
+      "size": 96,
+      "vw": 24.6,
+      "font": "Jost",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 9383,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 2,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      17,
+      20,
+      21,
+      24,
+      33,
+      35,
+      42,
+      80,
+      96
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.8
+     },
+     "measureChars": 42,
+     "max": {
+      "size": 96,
+      "vw": 24.6,
+      "font": "Jost",
+      "text": "Т"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.04,
+     "centerShare": 0.01,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#b4bbc0",
+     "bodyBgHsl": {
+      "h": 205,
+      "s": 0.09,
+      "l": 0.73
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#c4cace",
+       "top": 431,
+       "hsl": {
+        "h": 204,
+        "s": 0.09,
+        "l": 0.79
+       }
+      },
+      {
+       "color": "#1f4a30",
+       "top": 16,
+       "hsl": {
+        "h": 144,
+        "s": 0.41,
+        "l": 0.21
+       }
+      },
+      {
+       "color": "#dccb9f",
+       "top": 5304,
+       "hsl": {
+        "h": 43,
+        "s": 0.47,
+        "l": 0.74
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1c1c1c",
+       "share": 0.52
+      },
+      {
+       "color": "#e6ebe3",
+       "share": 0.31
+      },
+      {
+       "color": "#373f45",
+       "share": 0.15
+      },
+      {
+       "color": "#b4bbc0",
+       "share": 0.01
+      },
+      {
+       "color": "#1f4a30",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#1f4a30",
+      "hsl": {
+       "h": 144,
+       "s": 0.41,
+       "l": 0.21
+      },
+      "fg": "#e6ebe3"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 9,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Сравнить процессоры"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.48
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 1064,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 9665,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 0,
+      "height": 1064,
+      "words": 32,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Такт",
+       "size": 24,
+       "tag": "a"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 40,
+      "textRight": 58,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#compare.sec.wrap",
+      "tag": "section",
+      "top": 1176,
+      "height": 1758,
+      "words": 163,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Игры",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.wrap",
+      "tag": "section",
+      "top": 3046,
+      "height": 244,
+      "words": 40,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 28,
+      "textLeft": 16,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#builds.sec.wrap",
+      "tag": "section",
+      "top": 3403,
+      "height": 1199,
+      "words": 136,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 31,
+      "textLeft": 16,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#price.sec",
+      "tag": "section",
+      "top": 4713,
+      "height": 1182,
+      "words": 92,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "от 177 000 ₸",
+       "size": 42,
+       "tag": "p"
+      },
+      "left": 16,
+      "right": 24,
+      "textLeft": 16,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.sec.wrap",
+      "tag": "section",
+      "top": 6007,
+      "height": 1144,
+      "words": 43,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "Выбираешь задачу",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 32,
+      "textLeft": 16,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.sec.wrap",
+      "tag": "section",
+      "top": 7263,
+      "height": 631,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 40,
+      "right": 77,
+      "textLeft": 40,
+      "textRight": 77,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#order.sec",
+      "tag": "section",
+      "top": 8006,
+      "height": 584,
+      "words": 34,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Не знаешь, что выбрать?",
+       "size": 33,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 44,
+      "textLeft": 44,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.sec",
+      "tag": "footer",
+      "top": 8702,
+      "height": 963,
+      "words": 104,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 19,
+      "textLeft": 16,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 9312,
+      "height": 292
+     }
+    ],
+    "h1s": [
+     {
+      "text": "ПК ПОД ТВОЮ ЗАДАЧУ",
+      "size": 35,
+      "top": 559,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 16
+     },
+     {
+      "x": 38,
+      "n": 11
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 32px on the left, 62px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "WARN",
+   "id": "blank-gap",
+   "width": 1440,
+   "message": "A 412px stretch at 7252px holds nothing.",
+   "fix": "Check that it is a deliberate rest (once per page at most); otherwise close it to the normal section gap.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 390,
+   "message": "10 different font sizes (13, 17, 20, 21, 24, 33, 35, 42, 80, 96).",
+   "fix": "A page needs about five: display, heading, lead, body, small."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\desktop-page-02.jpg",
+    "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\tablet-page-01.jpg",
+    "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "C:\\Users\\Mars\\OneDrive\\Desktop\\плагины\\pc-site\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Желток. Кафе, где меню идёт по часам</title><meta name="description" content="Завтрак, обед и ужин. Сайт сразу показывает, что готовят прямо сейчас.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;700&family=Yanone+Kaffeesatz:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{--bg:#ffd23f;--ink:#2a1405;--btn:#2a1405;--bt:#ffd23f;--line:#2a140540}
+body[data-p=lunch]{--bg:#ff9f1c;--ink:#2b0f02;--btn:#2b0f02;--bt:#ffc04d;--line:#2b0f0250}
+body[data-p=dinner]{--bg:#43101a;--ink:#ffe3b0;--btn:#ffb800;--bt:#2a0a10;--line:#ffe3b040}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.5 Commissioner,sans-serif;transition:background .7s,color .7s}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,.y{font-family:'Yanone Kaffeesatz',sans-serif;font-weight:700;line-height:.88;letter-spacing:-.015em}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 54vw;min-height:calc(100svh - 40px);grid-template-rows:1fr auto}
+.l{padding:26px clamp(20px,3.4vw,52px) 20px;display:flex;flex-direction:column}
+.logo{font:700 38px/1 'Yanone Kaffeesatz',sans-serif;color:inherit;text-decoration:none;display:flex;justify-content:space-between;align-items:baseline}.logo span{font:400 15px Commissioner,sans-serif}
+#clock{font-size:clamp(28px,3vw,46px);margin-top:auto;padding-top:20px}
+h1{font-size:clamp(68px,min(9.6vw,19vh),168px);margin:4px 0 18px}
+.l>p{font-size:19px;max-width:32ch;margin-bottom:22px}
+.cta{align-self:flex-start;background:var(--btn);color:var(--bt);border:0;font-weight:700;font-size:18px;min-height:58px;padding:0 28px;display:inline-flex;align-items:center;text-decoration:none;transition:background .7s,color .7s}
+.l .cta{margin-bottom:auto}
+.ph{position:relative;overflow:hidden}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s}.ph img.on{opacity:1}
+.day{grid-column:1/-1;padding:14px clamp(20px,3.4vw,52px) 22px}
+.day label{display:grid;grid-template-columns:4fr 5fr 5.75fr;font-weight:500;font-size:16px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:78px;background:linear-gradient(var(--ink),var(--ink)) center/100% 3px no-repeat;cursor:grab;display:block}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6c9 0 7%,#ffc400 12% 55%,#f59a00);border:0;box-shadow:0 0 0 12px #fffdf6,0 5px 0 13px #0002}
+input[type=range]::-moz-range-thumb{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6c9 0 7%,#ffc400 12% 55%,#f59a00);border:0;box-shadow:0 0 0 12px #fffdf6}
+section.s{padding:clamp(64px,8vw,120px) clamp(20px,3.4vw,52px)}
+h2{font-size:clamp(52px,7.4vw,120px);margin-bottom:clamp(28px,3.5vw,54px)}
+.menu{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(28px,5vw,84px)}
+.star img{width:100%;aspect-ratio:1.1;object-fit:cover;display:block}.star .y{font-size:clamp(38px,4vw,62px);margin:18px 0 8px;display:flex;justify-content:space-between;gap:16px}
+.list{list-style:none;padding:0;border-top:3px solid}.list li{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding:15px 0 16px;border-bottom:1px solid var(--line)}.list .y{font-size:clamp(30px,2.9vw,44px)}.list p{font-size:16px}
+.list p+p{text-align:right;white-space:nowrap}
+#table{background:#fffdf6;color:#2a1405;display:grid;grid-template-columns:1fr minmax(300px,520px);gap:40px 6vw;align-items:center}
+#table h2{margin-bottom:18px}#table p{max-width:40ch;margin-bottom:26px}
+#table .cta{background:#2a1405;color:#ffd23f}#table :focus-visible{outline-color:#2a1405}
+.tb{position:relative;aspect-ratio:1;width:100%;max-width:520px;margin:auto}
+.tb:before{content:"";position:absolute;inset:21%;border-radius:50%;background:#e9b872;box-shadow:inset 0 0 0 10px #d79c4d}
+.tb .c{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}.tb .c .y{font-size:clamp(64px,8vw,104px)}
+.tb button{position:absolute;width:17%;aspect-ratio:1;border-radius:36% 36% 46% 46%;border:3px solid #2a1405;background:none;translate:-50% -50%;transition:background .2s}.tb button.on{background:#ff9f1c}.tb button:hover{background:#ffd23f}
+.hours{display:flex;flex-wrap:wrap;margin-bottom:28px}.hours button{background:none;border:1px solid #2a1405;margin:0 -1px -1px 0;min-height:48px;padding:0 16px}.hours button[aria-pressed=true]{background:#2a1405;color:#fff}
+.come{position:relative;min-height:min(78vh,640px);display:flex;align-items:flex-end}.come img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.come div{position:relative;background:var(--bg);padding:26px clamp(20px,3.4vw,52px) 30px;transition:background .7s}.come h2{font-size:clamp(44px,5vw,80px);margin-bottom:12px}
+.bar{display:none}
+@media(max-width:860px){.hero{display:flex;flex-direction:column;min-height:0}.ph{height:35svh;min-height:240px;order:-1}.l{padding:14px 20px 0}#clock{padding-top:14px}h1{font-size:clamp(66px,20vw,92px);margin-bottom:10px}.l>p{margin:0;font-size:17px}.l .cta{display:none}.day{padding:12px 20px 14px}.menu,#table{grid-template-columns:minmax(0,1fr)}#table{display:flex;flex-direction:column;align-items:flex-start;gap:0}#table>div:first-child{display:contents}.tb{order:1;margin:0 auto 28px}.hours{order:2}#table .cta{order:3}
+.bar{display:block;position:sticky;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg);transition:background .7s}.bar .cta{width:100%;justify-content:center;min-height:52px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body data-p="morning">
+<main><section class="hero"><div class="l"><a class="logo" href="#">Желток <span>8:00–23:00</span></a><p class="y" id="clock" aria-live="polite"></p><h1 id="h"></h1><p id="sub"></p><a class="cta" href="#table">Занять стол</a></div>
+<div class="ph" id="ph"><img src="img/c-morning.webp" alt="Тост с авокадо и яйцом, желток растекается"><img src="img/c-lunch.webp" alt="Паппарделле с грибами и шалфеем"><img src="img/c-ragu.webp" alt="Спагетти с рагу под горой пармезана" style="object-position:50% 66%"></div>
+<div class="day" id="day"><label for="r"><span>Завтрак</span><span>Обед</span><span>Ужин</span></label><input id="r" type="range" min="8" max="22.75" step=".25" aria-label="Время дня"></div></section>
+<section class="s" id="menu"><h2 id="mh"></h2><div class="menu"><div class="star" id="star"></div><ul class="list" id="list"></ul></div></section>
+<section class="s" id="table"><div><h2>Сколько вас?</h2><p>Нажмите на стул. Держим стол 20 минут, если задерживаетесь, просто напишите.</p><div class="hours" id="hours"></div><button class="cta" id="go"></button></div><div class="tb" id="tb"><div class="c"><span class="y"></span><span class="w"></span></div></div></section>
+<section class="come"><img src="img/c-table.webp" alt="Общий стол, гости делят завтрак"><div><h2>Один стол на всех</h2><p>Астана, адрес вашего кафе. Каждый день с 8 до 23.</p></div></section></main>
+<div class="bar"><a class="cta" href="#table">Занять стол</a></div>
+<script src="common.js"></script><script>
+const M={morning:{h:'Пора завтракать',s:'Яйцо варим 6 минут, чтобы желток растёкся по тосту. Ради этого всё и затевалось.',m:'Утром готовим',i:0,star:['c-benedict','Бенедикт с беконом',3900,'Спаржа, голландский соус, яйцо пашот. Режьте сразу.'],
+l:[['Тост с авокадо и яйцом',3200,'Зерновой хлеб, томаты',8],['Глазунья из двух яиц',2400,'Картофель, хлеб',7],['Круассан',1300,'Пекли в 6:30',1],['Капучино',1400,'Двойной эспрессо',3],['Завтрак целиком',4600,'Любое блюдо и кофе',10]]},
+lunch:{h:'Пора обедать',s:'Горячее на столе за 15 минут. Успеете вернуться до конца перерыва.',m:'Днём готовим',i:1,star:['c-lunch','Паппарделле с грибами',4200,'Шалфей, сливочное масло, пармезан.'],
+l:[['Обед за 15 минут',3500,'Суп дня, паста, чай',15],['Спагетти болоньезе',3900,'Соус томится 4 часа',12],['Суп дня',1900,'Спросите, какой сегодня',5],['Салат с фетой',2900,'Томаты, оливки, базилик',6],['Лимонад',1500,'Литр на двоих',3]]},
+dinner:{h:'Пора ужинать',s:'Свет тише, порции больше. После семи лучше занять стол заранее.',m:'Вечером готовим',i:2,star:['c-dinner','Рагу, которое ждало вас с&nbsp;утра',4900,'Говядина и томаты томятся с восьми часов. Подаём с хлебом.'],
+l:[['Ужин на двоих',11900,'Две пасты, салат, десерт',20],['Паппарделле с грибами',4200,'Шалфей, пармезан',14],['Салат с фетой',2900,'Томаты, оливки, базилик',6],['Ягодное пирожное',2100,'Две ложки сразу',2],['Чай из чабреца',1600,'Чайник на двоих',4]]}};
+const num=n=>n.toLocaleString('ru-RU'),r=$('#r');let part,seats=2,hour;
+const real=localHour(),isOpen=real>=8&&real<23;
+function time(v,live){const p=v<12?'morning':v<17?'lunch':'dinner';$('#clock').textContent=live?(isOpen?'Сейчас '+hhmm(real):'Сейчас закрыто. С 8:00'):'В '+hhmm(v);r.setAttribute('aria-valuetext',hhmm(v));if(p===part)return;part=p;const x=M[p];document.body.dataset.p=p;$('#h').textContent=x.h;$('#sub').textContent=x.s;$('#mh').textContent=x.m;$$('#ph img').forEach((e,i)=>e.classList.toggle('on',i==x.i));
+$('#star').innerHTML=`<img src="img/${x.star[0]}.webp" alt="${x.star[1].replace("&nbsp;"," ")}"><p class="y"><span>${x.star[1]}</span><span>${num(x.star[2])}</span></p><p>${x.star[3]}</p>`;
+$('#list').innerHTML=x.l.map(d=>`<li><span class="y">${d[0]}</span><span class="y">${num(d[1])}</span><p>${d[2]}</p><p>${d[3]} мин</p></li>`).join('');
+const hs=p=='morning'?[8,9,10,11]:p=='lunch'?[12,13,14,15,16]:[17,18,19,19.5,20,20.5,21,21.5];let av=isOpen?hs.filter(h=>h>real+.25):hs;const tom=!av.length||real>=23;if(!av.length)av=hs;hour=null;
+$('#hours').innerHTML=av.map(h=>`<button type="button" aria-pressed="false" data-h="${h}">${tom?'завтра ':''}${hhmm(h)}</button>`).join('');setHour(av[Math.min(av.length-1,p=='dinner'?2:1)]);}
+function setHour(h){hour=h;$$('#hours button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.h==h));paint()}
+const when=()=>{const b=$('#hours [aria-pressed=true]');return b?b.textContent.trim():''};
+function paint(){$$('#tb button').forEach((b,i)=>{b.classList.toggle('on',i<seats);b.setAttribute('aria-pressed',i<seats)});$('#tb .y').textContent=seats;$('#tb .w').textContent=plural(seats,'гость','гостя','гостей');$('#go').textContent=`Стол на ${seats}, ${when()}`}
+for(let i=0;i<8;i++){const b=document.createElement('button'),a=(i*45-90)*Math.PI/180;b.type='button';b.ariaLabel=`${i+1} ${plural(i+1,'гость','гостя','гостей')}`;b.style.cssText=`left:${50+40*Math.cos(a)}%;top:${50+40*Math.sin(a)}%;rotate:${i*45}deg`;b.onclick=()=>{seats=i+1;paint()};$('#tb').append(b)}
+$('#hours').onclick=e=>{e.target.dataset.h&&setHour(+e.target.dataset.h)};r.oninput=()=>time(+r.value);
+$('#go').onclick=()=>wa(`Здравствуйте! Хочу занять стол в «Желтке»: ${seats} ${plural(seats,'гость','гостя','гостей')}, ${when()}.`);
+r.value=isOpen?Math.min(22.75,real):8;time(+r.value,true);
+whyTour([['#h','Сайт знает, который час','В 9 утра никто не ищет ужин. Гость сразу видит то, что может заказать прямо сейчас, а не меню на сорок позиций.'],
+['#ph','Желток растекается не случайно','Самые «вкусные» снимки те, где еда в движении: течёт, тянется, дымится. Кадр взят крупно, как будто вилка уже у вас в руке.'],
+['#day','Желток — это солнце','Потяните его вправо: утро жёлтое и бодрое, вечер тёмный и тёплый, как свет в зале. Гость примеряет вечер ещё до визита.'],
+['#list','Цены без значка тенге, зато с минутами','Знак валюты напоминает о трате, поэтому здесь только числа. А минуты отвечают на главный вопрос обеда: успею или нет.'],
+['#tb','Стул вместо поля «количество гостей»','Нажал на стул и уже представил компанию за столом. Форма превращается в маленькое предвкушение.']]);
+</script></body></html>

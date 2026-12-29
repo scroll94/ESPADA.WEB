@@ -1,0 +1,80 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Жар. Мясо на углях, снятое на вашем градусе</title><meta name="description" content="Выберите прожарку в градусах, отруб и вес. Стейк снимут с углей точно по термометру.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;700&family=Sofia+Sans+Extra+Condensed:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{--k:#0c0a09;--k2:#171412;--t:#efe9e2;--m:#a79e95;--b:#efe9e2}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;background:var(--k)}
+body{background:var(--k);color:var(--t);font:400 18px/1.45 'Sofia Sans',sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+h1,h2,.c{font-family:'Sofia Sans Extra Condensed',sans-serif;font-weight:900;text-transform:uppercase;line-height:.86;letter-spacing:-.01em}
+.hero{position:relative;min-height:max(640px,calc(100svh - 40px));overflow:hidden;display:flex;flex-direction:column}
+.meat{position:absolute;right:0;top:0;bottom:0;width:72vw}
+.meat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.meat .off{filter:brightness(.2) saturate(.25)}.meat .lit{filter:brightness(1.12) saturate(1.22) contrast(1.04);opacity:0;transition:opacity .18s;-webkit-mask:radial-gradient(ellipse 62% 66% at 56% 52%,#000 38%,transparent);mask:radial-gradient(ellipse 62% 66% at 56% 52%,#000 38%,transparent)}
+.on .lit{opacity:1}
+.meat:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--k),transparent 38%),linear-gradient(0deg,var(--k),transparent 22%)}
+.lamp{position:absolute;z-index:3;top:0;left:56%;translate:-50% 0;width:150px;background:none;border:0;padding:0}
+.lamp svg{display:block;width:100%}.lamp .bulb{fill:#3b332d;transition:fill .15s}.on .bulb{fill:#fff0c2}
+.lamp span{display:block;font-size:15px;color:var(--t);margin-top:6px;text-shadow:0 1px 8px #000}
+.beam{position:absolute;z-index:1;top:84px;left:56%;translate:-50% 0;width:min(56vw,760px);height:70%;background:linear-gradient(#ffdf9a50,#ffdf9a00 85%);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%);opacity:0;transition:opacity .18s;pointer-events:none;mix-blend-mode:screen}.on .beam{opacity:1}
+header{pointer-events:none;position:relative;z-index:4;padding:24px clamp(20px,3.4vw,52px);display:flex;gap:28px;align-items:baseline}.logo{pointer-events:auto;font-size:44px;color:inherit;text-decoration:none}header p{color:var(--m)}
+.txt{position:relative;z-index:4;padding:0 clamp(20px,3.4vw,52px) 40px;margin-top:auto;max-width:760px}
+h1{font-size:clamp(66px,min(8.4vw,14.5vh),150px);margin-bottom:18px}
+.deg{display:grid;grid-template-columns:auto 1fr;gap:4px 22px;align-items:center;max-width:560px}
+.deg output{font-size:clamp(70px,7vw,108px)}.deg p b{display:block;font-size:22px}.deg p{color:var(--m);min-height:4.4em;display:flex;flex-direction:column;justify-content:center}.deg p b{color:var(--t)}
+input[type=range]{grid-column:1/-1;-webkit-appearance:none;appearance:none;width:100%;height:48px;background:linear-gradient(90deg,#b01530,#c73a44 28%,#cf7672 52%,#b08a78 76%,#7b5a48) center/100% 12px no-repeat;cursor:grab}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:46px;background:var(--b);border:0;border-radius:2px}input[type=range]::-moz-range-thumb{width:18px;height:46px;background:var(--b);border:0;border-radius:2px}
+.cta{background:var(--b);color:#0c0a09;border:0;font-weight:700;font-size:18px;min-height:58px;padding:0 28px;display:inline-flex;align-items:center;text-decoration:none}.cta:hover{background:#fff}
+.txt .cta{margin-top:18px}
+.cut{height:clamp(320px,56vh,520px);display:flex;flex-direction:column}.cut i{font-style:normal;display:flex;align-items:center;padding:0 clamp(20px,3.4vw,52px);min-height:30px;flex:1;transition:flex-grow .3s;color:#fff;font-size:16px;overflow:hidden}.cut i:nth-child(1),.cut i:nth-child(5){flex:0 0 32px;background:#2c1610}.cut i:nth-child(2),.cut i:nth-child(4){background:#76523f}#mid{font:900 clamp(56px,9vw,150px)/.86 'Sofia Sans Extra Condensed',sans-serif;text-transform:uppercase}
+.cap{padding:26px clamp(20px,3.4vw,52px) 0;display:flex;justify-content:space-between;gap:20px 60px;flex-wrap:wrap}.cap p{max-width:52ch}.cap p:last-child{color:var(--m)}
+.s{padding:clamp(70px,9vw,130px) clamp(20px,3.4vw,52px)}h2{font-size:clamp(58px,8.4vw,136px);margin-bottom:clamp(28px,4vw,56px)}
+.row{display:grid;grid-template-columns:clamp(200px,25vw,380px) 1fr auto;gap:clamp(18px,3vw,48px);align-items:center;border-top:1px solid #3a332e;padding:22px 0}.row:last-child{border-bottom:1px solid #3a332e}
+.ri{overflow:hidden;aspect-ratio:1.6}.ri img{width:100%;height:100%;object-fit:cover;filter:brightness(.55) saturate(.7);transition:filter .25s,transform .6s}.row:hover img,.row.sel img{filter:brightness(1.1) saturate(1.2);transform:scale(1.04)}
+.row h3{font-size:clamp(40px,4.4vw,72px)}.row p{color:var(--m);margin:8px 0 14px;max-width:40ch}
+.w{display:flex}.w button{background:none;border:1px solid #6b615a;margin-right:-1px;min-height:46px;padding:0 15px}.w button[aria-pressed=true]{background:var(--b);color:#0c0a09;border-color:var(--b)}
+.pr{text-align:right}.pr .c{font-size:clamp(40px,4vw,64px);display:block;margin-bottom:12px;white-space:nowrap}.pr button{background:none;border:1px solid var(--b);min-height:48px;padding:0 20px;font-weight:700}.sel .pr button{background:var(--b);color:#0c0a09}
+.fire{position:relative;padding:clamp(80px,12vw,180px) clamp(20px,3.4vw,52px);background:linear-gradient(90deg,#0c0a09 15%,#0c0a0955),url(img/s-fire.webp) center/cover}.fire h2{margin-bottom:20px}.fire p{max-width:44ch;font-size:20px}
+#order{display:grid;grid-template-columns:1fr 1fr;gap:40px 6vw;background:var(--b);color:#0c0a09}#order :focus-visible{outline-color:#0c0a09}#order h2{margin:0}#sum{font-size:clamp(34px,3.4vw,54px);line-height:1;margin-bottom:22px}#order .cta{background:#0c0a09;color:var(--b)}#order fieldset{border:0;padding:0;margin:0 0 24px}#order legend{font-weight:700;margin-bottom:10px}#order .w{flex-wrap:wrap}#order .w button{border-color:#0c0a09;margin-bottom:-1px}#order .w button[aria-pressed=true]{background:#0c0a09;color:var(--b)}#order small{display:block;margin-top:16px;font-size:16px}
+.bar{display:none}
+@media(max-width:860px){.hero{min-height:0}.meat{position:relative;width:100%;height:42svh;min-height:300px;margin-top:-92px}.meat:after{background:linear-gradient(0deg,var(--k),transparent 30%)}.meat .lit{-webkit-mask:radial-gradient(ellipse 80% 70% at 50% 58%,#000 45%,transparent);mask:radial-gradient(ellipse 80% 70% at 50% 58%,#000 45%,transparent)}.lamp{width:104px;left:68%}.beam{left:68%;top:58px;width:110vw}.lamp span{font-size:14px;white-space:nowrap;margin:6px -16px 0;background:#0c0a09b0;padding:3px 0}header{padding:18px 20px}header p{display:none}.txt{padding:0 20px 20px}h1{font-size:clamp(58px,17.4vw,84px);margin-bottom:14px}.txt .cta{display:none}.deg p{font-size:16px}
+.row{grid-template-columns:1fr auto}.ri{grid-column:1/-1}.row>div:nth-child(2){grid-column:1/-1}.row .pr{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}.pr .c{margin:0}#order{grid-template-columns:1fr}
+.bar{display:flex;position:sticky;bottom:0;z-index:20;background:#0c0a09;border-top:1px solid #3a332e;padding:10px 16px calc(10px + env(safe-area-inset-bottom));justify-content:space-between;align-items:center;gap:12px}.bar .cta{min-height:50px;padding:0 20px}.bar p{line-height:1.2;font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body><main>
+<section class="hero" id="hero"><header><a class="logo c" href="#">Жар</a><p>Мясо на углях. Астана, с 12 до 24</p></header>
+<div class="meat" id="meat"><img class="off" src="img/s-hero.webp" alt=""><img class="lit" src="img/s-hero.webp" alt="Стейк на решётке над раскалёнными углями"><div class="beam"></div>
+<button class="lamp" id="lamp" type="button" aria-pressed="false"><svg viewBox="0 0 150 92" aria-hidden="true"><path d="M75 0v34" stroke="#cfc6bc" stroke-width="3"/><ellipse class="bulb" cx="75" cy="80" rx="21" ry="11"/><path d="M62 32h26l5 12c24 5 40 18 45 38H12c5-20 21-33 45-38z" fill="#c9beb2"/></svg><span></span></button></div>
+<div class="txt"><h1>Снимем с&nbsp;углей на&nbsp;вашем градусе</h1><div class="deg" id="deg"><output class="c" for="t"></output><p aria-live="polite"><b></b><span></span></p><input id="t" type="range" min="48" max="71" step="1" value="54" aria-label="Температура внутри стейка"></div><a class="cta" href="#cuts">Выбрать мясо</a></div></section>
+<section id="slice"><div class="cut" id="cut"><i>корочка</i><i>прожарено</i><i id="mid"></i><i>прожарено</i><i>корочка</i></div>
+<div class="cap"><p id="feel"></p><p>Это срез стейка. Двигайте градус, и он изменится. Схема примерная, на углях проверяем термометром.</p></div></section>
+<section class="s" id="cuts"><h2>Что на углях</h2><div id="rows"></div></section>
+<section class="fire"><h2>Пять минут терпения</h2><p>После огня стейк отдыхает, и сок расходится обратно по мясу. Разрежешь раньше, и всё останется на доске. Поэтому несём не сразу. Это не задержка, это рецепт.</p></section>
+<section class="s" id="order"><h2>К какому часу разжечь?</h2><div><p id="sum" class="c"></p><fieldset><legend>Где едите</legend><div class="w" id="where"></div></fieldset><fieldset><legend>Когда</legend><div class="w" id="hour"></div></fieldset><button class="cta" id="go">Отправить в WhatsApp</button><small>Прожарка в градусах уйдёт повару вместе с заказом.</small></div></section></main>
+<div class="bar"><p id="mini"></p><a class="cta" href="#order">Заказать</a></div>
+<script src="common.js"></script><script>
+const hero=$('#hero'),lamp=$('#lamp');
+const light=v=>{hero.classList.toggle('on',v);lamp.setAttribute('aria-pressed',v);$('span',lamp).textContent=v?'Выключить лампу':'Включить лампу'};
+light(false);setTimeout(()=>light(true),700);lamp.onclick=()=>light(!hero.classList.contains('on'));
+const L=[[52,'С кровью, rare','Почти сырое внутри, прохладный центр.','Для тех, кто берёт стейк ради вкуса самого мяса. Лучше всего подходит филе: в нём мало жира, которому нужно время, чтобы растаять.'],[56,'Medium rare','Тёплый красный центр, максимум сока.','На этой прожарке жир рибая уже тает, а волокна ещё не сжались. Если сомневаетесь, оставьте 54°.'],[61,'Medium','Розовый по центру, упругий.','Золотая середина для компании, где у всех разные вкусы.'],[67,'Medium well','Чуть розового в самой середине.','Сока уже меньше, поэтому берите рибай: его выручает жир.'],[99,'Well done','Прожарено полностью, без розового.','Готовим без вздохов и уговоров. Снимаем ровно на градусе, чтобы не пересушить.']];
+const K=[[48,[163,18,42]],[54,[196,44,58]],[59,[207,106,104]],[65,[186,134,115]],[71,[134,100,82]]];
+const mix=T=>{let i=0;while(i<K.length-2&&T>K[i+1][0])i++;const[a,b]=[K[i],K[i+1]],k=(T-a[0])/(b[0]-a[0]);return a[1].map((c,j)=>Math.round(c+(b[1][j]-c)*k))};
+const C=[{n:'Каре ягнёнка',i:'s-rack',d:'Восемь рёбер, тимьян. Едят руками и молчат.',w:[600,900],p:26},{n:'Рибай',i:'s-hero',d:'Самый сочный отруб: внутри много жира, он тает на углях.',w:[300,400,500],p:33},{n:'Филе-миньон',i:'s-filet',d:'Самый нежный. Соус из красного вина, спаржа.',w:[200,300],p:49},{n:'Стейк мачете',i:'s-strips',d:'Плотный, с ярким вкусом. Подаём ломтиками с томатами.',w:[250,350],p:27}];
+let T=54,sel=1,wt=[600,300,200,250],where='В зале',hr;const cost=i=>Math.round(C[i].p*wt[i]/100)*100;
+const h=localHour(),hs=[13,15,18,19,20,21,22].filter(x=>h<12||h>=22||x>h+.7),tom=h>=22||!hs.length;const hours=(hs.length?hs:[18,19,20]).map(x=>(tom?'Завтра ':'')+x+':00');hr=hours[Math.min(1,hours.length-1)];
+function temp(){const x=L.find(l=>T<l[0]);$('#deg output').textContent=T+'°';$('#deg b').textContent=x[1];$('#deg span').textContent=x[2];$('#feel').textContent=x[3];$('#t').setAttribute('aria-valuetext',T+' градусов, '+x[1]);
+const c=mix(T),q=.5+(T-48)*.13,k=$$('#cut i');k[1].style.flexGrow=k[3].style.flexGrow=q;k[2].style.flexGrow=6;k[2].style.background=`rgb(${c})`;k[2].textContent=['прохладный центр','тёплый центр','розовый центр','чуть розовый','без розового'][L.indexOf(x)];sum()}
+function rows(){$('#rows').innerHTML=C.map((c,i)=>`<article class="row ${i==sel?'sel':''}"><div class="ri"><img src="img/${c.i}.webp" alt="${c.n}"></div><div><h3 class="c">${c.n}</h3><p>${c.d}</p><div class="w">${c.w.map(g=>`<button type="button" data-r="${i}" data-g="${g}" aria-pressed="${wt[i]==g}">${g} г</button>`).join('')}</div></div><div class="pr"><span class="c">${tg(cost(i))}</span><button type="button" data-r="${i}" aria-pressed="${i==sel}">${i==sel?'Выбрано':'Выбрать'}</button></div></article>`).join('');sum()}
+function sum(){const s=`${C[sel].n} ${wt[sel]} г, ${T}°`;$('#sum').innerHTML=s+'<br>'+tg(cost(sel));$('#mini').innerHTML=s+'<br><b>'+tg(cost(sel))+'</b>'}
+$('#rows').onclick=e=>{const b=e.target.closest('button');if(!b)return;const{r,g}=b.dataset;sel=+r;if(g)wt[r]=+g;rows();$(g?`[data-r="${r}"][data-g="${g}"]`:`.pr [data-r="${r}"]`).focus({preventScroll:true})};
+const opts=(id,a,get,set)=>{const d=()=>$(id).innerHTML=a.map(x=>`<button type="button" aria-pressed="${x==get()}">${x}</button>`).join('');$(id).onclick=e=>{if(e.target.tagName=='BUTTON'){const i=$$(id+' button').indexOf(e.target);set(e.target.textContent);d();$$(id+' button')[i].focus()}};d()};
+opts('#where',['В зале','Заберу сам','Доставка'],()=>where,v=>where=v);opts('#hour',hours,()=>hr,v=>hr=v);
+$('#t').oninput=e=>{T=+e.target.value;temp()};rows();temp();
+$('#go').onclick=()=>wa(`Здравствуйте! Хочу заказать: ${C[sel].n}, ${wt[sel]} г, прожарка ${T}° (${L.find(l=>T<l[0])[1]}).\n${where}, ${hr}. Сумма ${tg(cost(sel))}.`);
+whyTour([['#lamp','Та самая лампа','Как в мясном отделе: тёплый свет сверху делает мясо краснее и сочнее. Выключите её и сравните. Снимок один и тот же, меняется только свет.'],
+['#deg','Градусы вместо слов','«Средняя прожарка» у каждого своя. 54° одинаковы для гостя и повара, поэтому страх «опять пережарят» уходит ещё до заказа.'],
+['#slice','Красного на сайте нет. Кроме мяса','Кнопки и текст цвета кости, фон чёрный. Глазу не за что зацепиться, кроме самого стейка.'],
+['#rows','Дорогое стоит первым','После каре за '+tg(15600)+' рибай за '+tg(9900)+' ощущается спокойной ценой. Выбранное блюдо горит ярко, остальные приглушены, как на витрине.'],
+['.fire','Ожидание превращено в заботу','Пауза после огня раздражает, если о ней молчать. Если объяснить причину, гость ждёт спокойно и чувствует, что к мясу относятся серьёзно.']]);
+</script></body></html>
