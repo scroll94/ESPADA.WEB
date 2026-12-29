@@ -126,7 +126,7 @@ footer{position:absolute;inset:auto 0 0;display:flex;flex-wrap:wrap;gap:10px 32p
 .w-gor[data-c="1"]{--b:#0b4a86;--a:#ffa630;--o:#2b1600}.w-gor[data-c="2"]{--b:#8c101d;--a:#c5f03a;--o:#1d2a02}.w-gor[data-c="3"]{--b:#07443a;--a:#3fe0a6;--o:#04251d}.w-gor[data-c="4"]{--b:#2c1a78;--a:#3fe0dc;--o:#062a2c}
 .shelf{position:relative;height:clamp(300px,34vw,560px);margin:-1.4vw 0 0;touch-action:pan-y;cursor:grab;user-select:none}.shelf:active{cursor:grabbing}
 .shelf::before{content:"";position:absolute;inset:-12% -10%;background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 46%,transparent),transparent);opacity:.75;transition:opacity .6s}
-.can{position:absolute;inset:4% 0;height:92%;width:auto;margin:auto}.shelf canvas{position:absolute;inset:-7% -6%;width:112%;height:114%;opacity:0;pointer-events:none}.shelf.td canvas{opacity:1}.shelf.td .can{visibility:hidden}
+.can{position:absolute;inset:4% 0;height:92%;width:auto;margin:auto}.shelf canvas{position:absolute;inset:-7% -6%;width:112%;height:114%;opacity:0;pointer-events:none}.shelf.td canvas{opacity:1}.can{transition:opacity .3s,transform .3s}.shelf.td .can{opacity:0;transform:translateY(24px) scale(.94)}
 .w-gor .ds{font-size:clamp(18px,1.35vw,22px);line-height:1.35;min-height:1.4em}.why{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:12px 24px;margin:14px 0 22px;padding:14px 0;border:solid rgba(255,255,255,.28);border-width:1px 0}.why dt{font-size:clamp(24px,2.1vw,36px);font-weight:500;letter-spacing:-.05em;line-height:1.1}.why dd{font-size:16px}
 .pk{margin:0}.un{font-size:15px;opacity:.8;margin-top:-8px}
 @property --fx{syntax:"<percentage>";inherits:true;initial-value:50%}@property --fy{syntax:"<percentage>";inherits:true;initial-value:50%}@property --rx{syntax:"<percentage>";inherits:true;initial-value:120%}@property --ry{syntax:"<percentage>";inherits:true;initial-value:120%}
@@ -405,9 +405,9 @@ if (matchMedia("(hover:hover) and (pointer:fine)").matches && !reduce) {
   const taste = i => { v = i; pick(fl, fl[i]); O.dataset.c = i; q(".cb", O).textContent = V[i][2]; q(".ds", O).textContent = V[i][3]; can.src = `assets/img/can-${V[i][0]}.webp`; if (td) td.set(i); };
   fl.forEach((b, i) => b.addEventListener("click", () => taste(i))); pk.forEach(b => b.addEventListener("click", () => pick(pk, b))); taste(0);
   /* 3D грузим, только когда блок уже близко; без WebGL остаётся обычная картинка */
-  const near = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; near.disconnect(); shelf.classList.add("td"); const flat = () => shelf.classList.remove("td");
-    const s = document.createElement("script"); s.src = "assets/gorilla3d.js"; s.onload = () => Banka(q("canvas", O), V.map(x => ({ tex: `assets/img/tex-${x[0]}.webp`, col: x[4], w: x[5] })), reduce).then(b => { td = b; b.set(v); if (met) b.play(); }).catch(flat); s.onerror = flat; document.head.append(s);
-  }, { rootMargin: "900px 0px" }); near.observe(shelf);
+  const near = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; near.disconnect(); const flat = () => shelf.classList.remove("td");
+    const s = document.createElement("script"); s.src = "assets/gorilla3d.js"; s.onload = () => Banka(q("canvas", O), V.map(x => ({ tex: `assets/img/tex-${x[0]}.webp`, col: x[4], w: x[5] })), reduce).then(b => { td = b; b.set(v); shelf.classList.add("td"); if (met) b.play(); }).catch(flat); s.onerror = flat; document.head.append(s);
+  }, { rootMargin: "2600px 0px" }); near.observe(shelf);
   new IntersectionObserver(([e], ob) => { if (e.isIntersecting) { met = true; ob.disconnect(); if (td) td.play(); } }, { threshold:.45 }).observe(shelf);
   q(".go", O).addEventListener("click", () => send(O, "Новый заказ: " + pk.find(b => b.getAttribute("aria-pressed") === "true").textContent, "Вкус «" + V[v][1] + "». Состав клиент посмотрел на сайте, вопросов нет."));
 
